@@ -15,16 +15,10 @@
 
 <p align="center">
   <a href="LICENSE-CODE"><img alt="MIT License" src="https://img.shields.io/badge/Code%20License-MIT-22C55E?style=flat-square&logo=opensourceinitiative&logoColor=white"></a>
-  <a href="#"><img alt="README Design Revision" src="https://img.shields.io/badge/README%20Design-v4.0-9333EA?style=flat-square"></a>
   <a href="#"><img alt="Excel 2019" src="https://img.shields.io/badge/Excel-2019%2B-217346?style=flat-square&logo=microsoft-excel&logoColor=white"></a>
   <a href="#"><img alt="No VBA" src="https://img.shields.io/badge/VBA-Not%20Required-0EA5E9?style=flat-square"></a>
   <a href="#"><img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-Yes-16A34A?style=flat-square&logo=github"></a>
   <a href="#"><img alt="Made in Bangladesh" src="https://img.shields.io/badge/Made%20in-Bangladesh-006A4E?style=flat-square"></a>
-  <a href="../../stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit?style=flat-square&logo=github"></a>
-  <a href="../../forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit?style=flat-square&logo=github"></a>
-  <a href="../../issues"><img alt="Issues" src="https://img.shields.io/github/issues/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit?style=flat-square&logo=github"></a>
-  <a href="../../commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit?style=flat-square&logo=github"></a>
-  <a href="../../graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/samusa099/Bangladesh-MPO-School-College-Salary-Tax-Toolkit?style=flat-square&logo=github"></a>
 </p>
 
 <p align="center">
