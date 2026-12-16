@@ -6,7 +6,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
   pull-requests: read
   models: read
 
@@ -16,6 +15,11 @@ concurrency:
 
 jobs:
   review:
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: read
+      models: read
     name: Review PR with GitHub Models
     if: >-
       github.event.pull_request.draft == false &&
