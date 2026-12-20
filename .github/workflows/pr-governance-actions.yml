@@ -177,7 +177,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Skill Eval
-        uses: skill-bench/skill-eval-action@32cb44e77cf3147ebbe140a953065e0ac89eddb6 # v1.3.0
+        uses: skill-bench/skill-eval-action@085db8800d23780d0bd52ebf5ba1b4313caf27c7 # v1.3.2
         with:
           skill-name: ${{ vars.SKILL_NAME }}
           skill-path: ${{ vars.SKILL_PATH }}
